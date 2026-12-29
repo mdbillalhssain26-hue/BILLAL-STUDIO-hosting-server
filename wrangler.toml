@@ -1,0 +1,14 @@
+name = "billal-studio"
+main = "src/api.js"
+compatibility_date = "2026-01-01"
+[assets]
+directory = "./public"
+[vars]
+SUPABASE_URL = "https://YOUR-REF.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "YOUR-PUBLISHABLE-KEY"
+SITES_URL = "https://billal-sites.YOUR-NAME.workers.dev"
+SITE_DOMAIN = ""
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 40, period = 60 }

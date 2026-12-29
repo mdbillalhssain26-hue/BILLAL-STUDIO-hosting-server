@@ -1,0 +1,6 @@
+name = "billal-sites"
+main = "src/sites.js"
+compatibility_date = "2026-01-01"
+[vars]
+SUPABASE_URL = "https://YOUR-REF.supabase.co"
+SITE_DOMAIN = ""
